@@ -8,6 +8,11 @@ You can:
 - set your own health insurance `Zusatzbeitrag`
 - calculate annual and monthly netto with a transparent breakdown
 
+## Screenshots
+
+![Calculator UI - Input Form](docs/images/screenshot-2026-02-17-10-09-22.png)
+![Calculator UI - Results Breakdown](docs/images/screenshot-2026-02-17-10-09-44.png)
+
 ## Stack
 
 - Backend: `Express` (`/server`)
